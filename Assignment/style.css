@@ -1,0 +1,183 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+/* header style stat */
+.header{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: #fff;
+    font-size: 24px;
+}
+.logo img {
+    width: 120px;
+    height: auto;
+}
+/* header style end */
+
+/* hero section style start */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+    background: #ffecec;
+    align-items: center;
+}
+.hero-text h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+.hero-text p {
+    margin-bottom: 9px;
+}
+.price {
+    font-size: 22px;
+    font-weight: bold;
+    color: #ff3e89;
+}
+.btn {
+    background: #ff3e89;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.hero-img img {
+    width: 350px;
+}
+/* hero section style end */
+
+/* Category section style start */
+
+.categories {
+    padding: 50px;
+}
+h2 {
+    display: block;
+    font-size: 1.5em;
+    margin-block-start: 0.83em;
+    margin-block-end: 0.83em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;
+    unicode-bidi: isolate;
+}
+.category-box {
+    display: flex;
+    gap: 20px;
+}
+.watch {
+    background: orange;
+}
+.cat {
+    padding: 25px 30px;
+    color: #fff;
+    font-size: 22px;
+    border-radius: 12px;
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.bag {
+    background: hotpink;
+}
+.shoes {
+    background: blue;
+}
+
+/* Category section style end */
+
+/* Shoes section style start */
+.products{
+    padding: 50px;
+}
+.product-container {
+    display: flex;
+    gap: 20px;
+}
+.product-card {
+    width: 33%;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    color: #222;
+}
+.product-card img {
+    width: 200px;
+}
+.price-1 {
+    font-size: 22px;
+    font-weight: bold;
+    color: #222;
+}
+.btn1 {
+    background: #222;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    align-items: center;
+    gap: 4px;
+}
+    margin-left: 5px;
+
+/* Shoes section style end */
+
+/* Newsletter section style start */
+section {
+    display: block;
+    unicode-bidi: isolate;
+}
+.newsletter {
+    background: #ffecec;
+    padding: 50px;
+    text-align: center;
+}
+.newsletter-box {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+h2 {
+    display: block;
+    font-size: 1.5em;
+    margin-block-start: 0.83em;
+    margin-block-end: 0.83em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;
+    unicode-bidi: isolate;
+}
+p {
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+}
+.newsletter-box input {
+    padding: 10px;
+    width: 250px;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+}
+.btn {
+    background: #ff3e89;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
